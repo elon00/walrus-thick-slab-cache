@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms walrus_thick_slab_cache_reentrancy_blocked
+#print axioms walrus_thick_slab_cache_underpaid_rejected
+#print axioms walrus_thick_slab_cache_zero_owner_rejected
+#print axioms walrus_thick_slab_cache_mint_preserves_cap
+#print axioms walrus_thick_slab_cache_mint_conserves_supply_diff
+end LeanVerify
